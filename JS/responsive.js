@@ -5,13 +5,10 @@ const navbar_bnt = document.querySelector('.navBar_respoUi_btn');
 navbar_bnt.addEventListener("click", () => {
     navBtn_respui.style.display = 'none';
     main_Navbar.style.display = 'flex'
-})
-
-navbar_bnt.addEventListener("click", () => {
-  main_Navbar.classList.remove("disable");
-  [dashboard, transaction, analytics, budget].forEach(page => {
-    page.classList.add("disable");
-  });
+    main_Navbar.classList.remove("disable");
+    [dashboard, transaction, analytics, budget].forEach(page => {
+      page.classList.add("disable");
+    });
 })
 
 const respouiLogic = window.matchMedia('(min-width: 450px)');
@@ -28,8 +25,8 @@ function showPage(activePage) {
   main_Navbar.classList.add('disable')
 
   if (respouiLogic.matches) {
-    main_Navbar.style.display = 'none';
     navBtn_respui.style.display = 'flex';
+    main_Navbar.style.display = 'none'
   } else {
     main_Navbar.style.display = ''; 
     navBtn_respui.style.display = '';
