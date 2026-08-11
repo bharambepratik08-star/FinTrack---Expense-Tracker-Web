@@ -92,24 +92,76 @@ final_e.addEventListener("click", () => {
 // just for demo not the final btn
 const clear = document.querySelector('.clear_data');
 
+// clear.addEventListener("click", () => {
+//     localStorage.clear();
+//     expense_data.length = 0,
+//     budget_data.length = 0,
+//     special_saving_data.length = 0,
+//     printing(expense_data)
+//     special_data_printing(special_saving_data);
+//     run_msg("All data cleared successfully!")
+//     data_budget_pri();
+//     updateAnalyticsChart();
+//     calculateExpense()
+//     calculateIncome()
+//     calculateSavings()
+//     calculateDailyAvg ()
+//     dash_expense();
+//     dash_income();
+//     dash_saving();
+//     dash_total_balance();
+//     breakdown_co_si();
+//     print_recent_transaction();
+//     updateSpendingCategoryChart();
+//     print_recent_budget();
+    
+// })
+
+
+// Located at the bottom of add-data_expense.js
 clear.addEventListener("click", () => {
+    // 1. Clear Local Storage
     localStorage.clear();
-    expense_data.length = 0,
-    budget_data.length = 0,
-    printing(expense_data)
-    run_msg("All data cleared successfully!")
-    data_budget_pri();
+
+    // 2. Clear ALL local data arrays (Empty them, don't just reassign)
+    expense_data.length = 0;
+    budget_data.length = 0;
+    special_saving_data.length = 0;
+    
+    // Check if Sspec_adding exists and clear it (used for special saving progress)
+    if (typeof Sspec_adding !== 'undefined') {
+        Sspec_adding.length = 0;
+    }
+
+    // 3. UI Notifications
+    run_msg("All data cleared successfully!");
+
+    // 4. Update Transaction & Budget Pages
+    printing(expense_data); 
+    special_data_printing(special_saving_data);
+    data_budget_pri(budget_data);
+
+    // 5. Update Analytics
+    calculateExpense();
+    calculateIncome();
+    calculateSavings();
+    calculateDailyAvg();
     updateAnalyticsChart();
-    calculateExpense()
-    calculateIncome()
-    calculateSavings()
-    calculateDailyAvg ()
+    breakdown_co_si();
+
+    // 6. Update Dashboard Summary
     dash_expense();
     dash_income();
     dash_saving();
     dash_total_balance();
-    breakdown_co_si();
+
+    // 7. Refresh Dashboard Visuals (The missing links)
     print_recent_transaction();
     updateSpendingCategoryChart();
-    print_recent_budget();
-})
+    print_recent_budget(); // Refresh the Recent Budget table
+    
+    // ADD THIS LINE: It clears the Special Saving table on the dashboard
+    if (typeof print_recent_sspec === 'function') {
+        print_recent_sspec(); 
+    }
+});

@@ -150,7 +150,7 @@
     border-radius: 2px;
     height: 18px;
     font-size: 16px;
-    background-color: var(--border-color);
+    background-color: var(--card-color);
     color: var(--text-muted);
     visibility: none;
     opacity: 0;
@@ -259,7 +259,7 @@
     border-radius: 2px;
     height: 18px;
     font-size: 16px;
-    background-color: var(--border-color);
+    background-color: var(--card-color);
     color: var(--text-muted);
     visibility: none;
     opacity: 0;

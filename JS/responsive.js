@@ -6,7 +6,7 @@ navbar_bnt.addEventListener("click", () => {
     navBtn_respui.style.display = 'none';
     main_Navbar.style.display = 'flex'
     main_Navbar.classList.remove("disable");
-    [dashboard, transaction, analytics, budget].forEach(page => {
+    [dashboard, transaction, analytics, budget, setting].forEach(page => {
       page.classList.add("disable");
     });
 })
@@ -15,7 +15,7 @@ const respouiLogic = window.matchMedia('(min-width: 450px)');
 
 function showPage(activePage) {
 
-  [dashboard, transaction, analytics, budget].forEach(page => {
+  [dashboard, transaction, analytics, budget, setting].forEach(page => {
     page.classList.add("disable");
   });
   
@@ -39,6 +39,7 @@ if (!respouiLogic.matches) {
   dashboard_b.addEventListener("click", () => showPage(dashboard));
   analytics_b.addEventListener("click", () => showPage(analytics));
   budget_b.addEventListener("click", () => showPage(budget));
+  setting_b.addEventListener("click", () => showPage(setting));
 }
 
 

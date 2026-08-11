@@ -1,4 +1,11 @@
 @media screen and (max-width: 450px)  {
+
+    .budget-form {
+        display: flex;
+        justify-content: center;
+    }
+
+
     .add-expense-incomemain {
         height: 100%;
         width: 100%;
@@ -6,9 +13,11 @@
         .add-expense-income-page {
             min-width: 100%;
             border-radius: 0;
+            height: 100%;
 
             .upper-add-expense-income {
-                padding: 16px 16px 8px;
+                padding: 8px 16px ;
+                
                 .close-expense {
                     display: none;
                     visibility: none;
@@ -19,8 +28,16 @@
             .expense-income-form {
                 padding: 0.5em 1rem;
 
+                .expense-merchant-input {
+                    margin: 0;
+                }
+
                 .expense-value-input {
                     padding: 12px;
+                }
+                
+                .expense-description {
+                    gap: 6px;
                 }
 
                 .cato-selection {
@@ -34,6 +51,7 @@
                         button {
                             border-radius: 12px;
                             flex-direction: column;  
+                            padding: 8px;
                         }
                     }
 
@@ -49,6 +67,7 @@
 
                     .fix-copy-val {
                         width: 100%;
+                        gap: 6px;
 
                         .ipico {
                             display: flex;
@@ -60,6 +79,11 @@
                 }
             }
         }
+    }
+
+    .notification {
+        width: 73%;
+        top: 5.5rem;
     }
 
     .navbar-Btn {
@@ -186,7 +210,14 @@
         gap: 12px;
     }
 
+    .delete-button-budget,
+    .delete-button-sspec {
+        visibility: visible;
+        opacity: 1;
+    }
+
     .spending-chart-box {
+        max-width: 100%;
         border-radius: 16px;
     }
 
@@ -194,4 +225,9 @@
         display: flex;
         justify-content: center;
     }
+
+    .save-cancel {
+        padding: 4px 18px 4px;
+    }
+
 }

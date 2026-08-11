@@ -194,7 +194,7 @@ body {
 }
 
 .upper-add-expense-income {
-    padding: 32px 32px 16px;
+    padding: 8px 32px 16px;
     justify-content: space-between;
 
     .close-expense {
@@ -287,7 +287,7 @@ textarea {
     }
 
     .cato-selection {
-        margin-top: 24px;
+        margin-top: 12px;
 
         p {
             color: #1f1f1f;
@@ -318,7 +318,7 @@ textarea {
     }
 
     .date-method-input {
-        margin-top: 24px;
+        margin-top: 12px;
         flex-direction: row;
         gap: 12px;
 
@@ -368,7 +368,7 @@ textarea {
     }
 
     .expense-description {
-        margin-top: 24px;
+        margin-top: 12px;
         flex-direction: column;
         gap: 12px;
 
@@ -483,7 +483,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 }
 
 .save-cancel {
-    padding: 32px;
+    padding: 12px 32px 4px;
     justify-content: end;
     gap: 12px;
 
@@ -557,7 +557,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
     position: fixed;
     top: 5rem;
     right: 2rem;
-    background-color: var(--bud-bg);
+    background-color: var(--border-color);
     border-radius: 12px;
     padding: 16px 24px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);

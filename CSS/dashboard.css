@@ -4,6 +4,7 @@
 }
 
 .dashboard-box {
+    justify-content: center;
     width: 100% !important;
     gap: 30px;
     min-width: 480px;

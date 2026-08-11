@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="CSS/analytic.css">
     <link rel="stylesheet" href="CSS/budget.css">
     <link rel="stylesheet" href="CSS/default-mobile.css">
+    <link rel="stylesheet" href="CSS/setting.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glassmorphism-css@1.0.0/dist/glassmorphism.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -31,9 +32,6 @@
                 </div>
             </div>
             <div class="right-side display align-items justify-items">
-                <button id="theme-toggle" style="background:none; border:none; color:inherit; cursor:pointer; margin-right:15px; font-size:1.2rem;">
-                    <i class="fa-solid fa-moon" id="theme-icon"></i>
-                </button>
                 <i class="fa-regular fa-circle-user"></i>
             </div>
         </div>
@@ -343,35 +341,35 @@
                 <div class="cato-selection font">
                     <p>Select Category</p>
                     <div class="grid-cato cato-e font">
-                        <button type="button" value="Dining" class="buttons_b buttons_ei dining display align-items justify-items">
+                        <button type="button" value="Dining" class="budget_btn buttons_b buttons_ei dining display align-items justify-items">
                             <i class="fa-solid fa-utensils"></i>
                             <p>Dining</p>
                         </button>
-                        <button type="button" value="Shopping" class="buttons_b buttons_ei shopping display align-items justify-items">
+                        <button type="button" value="Shopping" class="budget_btn buttons_b buttons_ei shopping display align-items justify-items">
                             <i class="fa-solid fa-bag-shopping"></i>
                             <p>Shopping</p>
                         </button>
-                        <button type="button" value="Transport" class="buttons_b buttons_ei transport display align-items justify-items">
+                        <button type="button" value="Transport" class="budget_btn buttons_b buttons_ei transport display align-items justify-items">
                             <i class="fa-solid fa-car"></i>
                             <p>Transport</p>
                         </button>
-                        <button type="button" value="Bills" class="buttons_b buttons_ei bills display align-items justify-items">
+                        <button type="button" value="Bills" class="budget_btn buttons_b buttons_ei bills display align-items justify-items">
                             <i class="fa-solid fa-receipt"></i>
                             <p>Bills</p>
                         </button>
-                        <button type="button" value="Health" class="buttons_b buttons_ei health display align-items justify-items">
+                        <button type="button" value="Health" class="budget_btn buttons_b buttons_ei health display align-items justify-items">
                             <i class="fa-solid fa-stethoscope"></i>
                             <p>Health</p>
                         </button>
-                        <button type="button" value="Leisure" class="buttons_b buttons_ei leisure display align-items justify-items">
+                        <button type="button" value="Leisure" class="budget_btn buttons_b buttons_ei leisure display align-items justify-items">
                             <i class="fa-solid fa-masks-theater"></i>
                             <p>Leisure</p>
                         </button>
-                        <button type="button" value="Housing" class="buttons_b buttons_ei housing display align-items justify-items">
+                        <button type="button" value="Housing" class="budget_btn buttons_b buttons_ei housing display align-items justify-items">
                             <i class="fa-solid fa-home"></i>
                             <p>Housing</p>
                         </button>
-                        <button type="button" value="Other" class="buttons_b buttons_ei other display align-items justify-items">
+                        <button type="button" value="Other" class="budget_btn buttons_b buttons_ei other display align-items justify-items">
                             <i class="fa-solid fa-ellipsis"></i>
                             <p>Other</p>
                         </button>
@@ -479,12 +477,12 @@
             </div>
             <div class="budgets-table common-display-table display">
                 <div class="head-budget">
-                    <h2>Recent Budgets</h2>
+                    <h3>Recent Budgets</h3>
                 </div>
             </div>
             <div class="sspec-table common-display-table display">
                 <div class="head-budget">
-                    <h2>Special Saving</h2>
+                    <h3>Special Saving</h3>
                 </div>
             </div>
         </div>
@@ -513,9 +511,6 @@
         </div>
         <div class="transaction-box-his-respoui display font">
                 
-        </div>
-        <div class="clear_data">
-            <button>Clear Data</button>
         </div>
     </main>
     <!-- Analytics -->
@@ -606,8 +601,22 @@
     </main>
     <!-- Setting -->
     <main class="setting display align-items disable font justify-items">
-        <div class="setting_text">
-            <h2>Settings</h2>
+        <div class="setting-page display align-items justify-items">
+            <h2>Setting</h2>
+            <div class="clear-all-btn common-setting-one display align-items">
+                <h3>Clear All Data</h3>
+                <div class="clear_data">
+                    <button>Clear Data</button>
+                </div>
+            </div>
+            <div class="light-daark-btn common-setting-one display align-items">
+                <h3>App appearance</h3>
+                <div class=" buto display align-items justify-items">
+                    <button id="theme-toggle" style="background:none; border:none; color:inherit; cursor:pointer; margin-right:15px; font-size:1.2rem;">
+                        <i class="fa-solid fa-moon" id="theme-icon"></i>
+                    </button>
+                </div>
+            </div>
         </div>
     </main>
     <main class="noti">

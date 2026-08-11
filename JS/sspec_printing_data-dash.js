@@ -41,7 +41,9 @@ function inner_sspec(data) {
 
 // give the budget (recent - last 5) to inner_sspec to print
 function print_recent_sspec() {
-    recent_list_sspec_cont.innerHTML = '<div class="head-budget"><h2>Recent Special Saving</h2></div>';
+    recent_list_sspec_cont.innerHTML = '<div class="head-budget"><h3>Recent Special Saving</h3></div>';
+
+    if (special_saving_data.length === 0) return; 
     
     const start = special_saving_data.length - 1;
     const end = Math.max(0, special_saving_data.length - 5);
