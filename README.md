@@ -105,26 +105,41 @@ This means:
 ## 📂 Project Structure
 
 ```text
-FinTrack/
+ResTrack/
 │
 ├── CSS/
-│   ├── Dashboard/
-│   ├── Analytics/
-│   ├── Budgets/
-│   ├── Settings/
-│   ├── Transactions/
-│   ├── Mobile/
-│   └── Tablet/
+│   ├── analytic.css
+│   ├── budget.css
+│   ├── dashboard.css
+│   ├── default.css
+│   ├── default-mobile.css
+│   ├── default-tab.css
+│   ├── setting.css
+│   └── transaction.css
 │
 ├── JS/
-│   ├── Dashboard/
-│   ├── Analytics/
-│   ├── Budgets/
-│   ├── Settings/
-│   ├── Transactions/
-│   └── Responsive/
+│   ├── add-data_expense.js
+│   ├── add-data-income.js
+│   ├── add-data-saving.js
+│   ├── analytics_chart.js
+│   ├── analytics-sum.js
+│   ├── budget-data-add.js
+│   ├── budget-print.js
+│   ├── cate_breakdown.js
+│   ├── dashboard-ana.js
+│   ├── dash-cato-char.js
+│   ├── notifi.js
+│   ├── print-transaction.js
+│   ├── recent-budget.js
+│   ├── recent-transaction.js
+│   ├── responsive.js
+│   ├── script.js
+│   ├── special_saving_add_data.js
+│   ├── special_saving_data_print.js
+│   └── spec-printing-data-dash.js
 │
-├── Index.html
+├── index.html
+│
 └── README.md
 ```
 
@@ -135,19 +150,6 @@ FinTrack was designed around three main ideas:
 1. **Simple** — adding financial data should be quick.
 2. **Visual** — users should be able to understand their finances through summaries and charts.
 3. **Practical** — the application should provide useful financial information rather than simply storing transactions.
-
-## 🔮 Future Improvements
-
-Possible future improvements include:
-
-* Backend database integration
-* User authentication
-* Cloud synchronization
-* Data export/import
-* More advanced financial reports
-* Recurring transaction support
-* Improved budget alerts
-* Additional analytics
 
 ## 👨‍💻 Author
 
